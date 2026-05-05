@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+env/
+ENV/
+.pytest_cache/
+
+# Cache
+.akshare_cache/
+cache/
+*.cache
+*.pyc
+
+# OpenClaw - Sensitive Data
+.openclaw/
+openclaw.json
+openclaw.json.bak*
+update-check.json
+cron/
+delivery-queue/
+devices/
+logs/
+state/
+tasks/
+subagents/
+flows/
+credentials/
+memory/*.sqlite
+memory/.dreams/
+
+# Session Data
+agents/**/sessions/
+agents/**/auth-profiles.json
+agents/**/models.json
+
+# Media & Reports
+media/
+reports/
+output/
+charts/
+completions/
+*.pdf
+*.csv
+*.xlsx
+*.png
+*.jpg
+
+# Raw Data
+**/raw_data/
+**/normalized_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Config
+.env
+.env.local
+.secrets
+config.json
+
+# Temporary files
+*.tmp
+*.log
+*.bak
